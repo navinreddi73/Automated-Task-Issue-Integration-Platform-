@@ -1,0 +1,9 @@
+package com.dev.project.dev.project;
+
+public enum IssuePriority {
+    LOW, HIGH, MEDIUM, CRITICAL
+}
+
+public enum IssueStatus {
+    OPEN, TODO, INPROGRESS, INREVIEW, DONE, CLOSED, REOPEN, BLOCK
+}
